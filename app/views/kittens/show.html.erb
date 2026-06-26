@@ -1,9 +1,9 @@
-<%= link_to "All Kittens", kittens_path %>
-<h1>Kitten</h1>
 
-<h2><%= @kitten.name %></h2>
+<h1><%= @kitten.name %></h1>
 Age: <%= @kitten.age %><br>
 Cuteness: <%= @kitten.cuteness %><br>
 Softness: <%= @kitten.softness %><br>
 
 <%= link_to "Edit", edit_kitten_path(@kitten) %>
+
+<%= link_to "All Kittens", kittens_path %>
