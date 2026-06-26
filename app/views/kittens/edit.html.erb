@@ -1,4 +1,5 @@
 <h1>Edit kitten</h1>
 
 <%= render "form", kitten: @kitten %>
+<%= button_to "Delete", @kitten, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
 <%= link_to "Cancel", @kitten %>

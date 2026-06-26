@@ -5,5 +5,6 @@ Cuteness: <%= @kitten.cuteness %><br>
 Softness: <%= @kitten.softness %><br>
 
 <%= link_to "Edit", edit_kitten_path(@kitten) %>
+<%= button_to "Delete", @kitten, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
 
 <%= link_to "All Kittens", kittens_path %>

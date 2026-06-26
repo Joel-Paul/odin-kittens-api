@@ -7,7 +7,8 @@
       Name: <%= link_to k.name, kitten_path(k) %><br>
       Age: <%= k.age %><br>
       Cuteness: <%= k.cuteness %>%<br>
-      Softness: <%= k.softness %>%
+      Softness: <%= k.softness %>%<br>
+      <%= button_to "Delete", k, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
     </li>
   <% end %>
 </ul>
